@@ -1,0 +1,19 @@
+# Example: pin the bundle from your own profile patch layer.
+#
+# The bundle is activated automatically when installed, so this file is only
+# needed when you want an explicit entry (for example in a shared, checked-in
+# profile) or want to disable it selectively.
+#
+# Install from GitHub:
+#   dsh plugin --profile web add github:KunKun24/autonomous-dev-security-auditor-skills
+#
+# Install the prebuilt tarball attached to a release:
+#   dsh plugin --profile web add https://github.com/KunKun24/autonomous-dev-security-auditor-skills/releases/latest/download/autonomous-dev-security-auditor-skills.tgz
+
+- insert:
+    - id: autonomous-dev-security-auditor-skills
+      name: 'autonomous-dev-security-auditor-skills'
+
+# To turn it off without uninstalling, replace the entry above with:
+# - id: autonomous-dev-security-auditor-skills
+#   disabled: true

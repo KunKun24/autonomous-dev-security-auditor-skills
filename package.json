@@ -1,0 +1,47 @@
+{
+  "name": "autonomous-dev-security-auditor-skills",
+  "version": "1.0.0",
+  "description": "Autonomous development and security-audit skill for people who cannot code: turns a plain-language request into a checked project, a plan, working code, real tests, an audit and a delivery report.",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills/",
+    "examples/",
+    "docs/images/",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "skill",
+    "autonomous-development",
+    "security-audit",
+    "code-review",
+    "telegram-bot"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KunKun24/autonomous-dev-security-auditor-skills.git"
+  },
+  "homepage": "https://github.com/KunKun24/autonomous-dev-security-auditor-skills",
+  "bugs": {
+    "url": "https://github.com/KunKun24/autonomous-dev-security-auditor-skills/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-skill-filesystem": ">=0.1.0-rc.6 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
