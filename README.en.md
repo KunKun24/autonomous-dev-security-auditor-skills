@@ -1,5 +1,6 @@
 # autonomous-dev-security-auditor-skills · Autonomous Dev & Security Auditor
 
+[![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/KunKun24/dsh-plugin-stats/main/badges/autonomous-dev-security-auditor-skills.json)](https://github.com/KunKun24/dsh-plugin-stats)
 <p>
   <img alt="DSH plugin" src="https://img.shields.io/badge/DSH-plugin-4cc9f0">
   <img alt="version" src="https://img.shields.io/badge/version-1.0.0-35d0ba">
