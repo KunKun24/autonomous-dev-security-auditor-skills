@@ -1,6 +1,6 @@
 {
   "name": "autonomous-dev-security-auditor-skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Autonomous development and security-audit skill for people who cannot code: turns a plain-language request into a checked project, a plan, working code, real tests, an audit and a delivery report.",
   "type": "module",
   "main": "index.js",
